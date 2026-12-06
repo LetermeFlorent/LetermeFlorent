@@ -25,10 +25,10 @@ Répartition du code sur mes dépôts publics : Rust 37 %, PHP 26 %, PowerShell 
 ## Activité récente
 
 <!--START_SECTION:activity-->
+- 1 commit poussé sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
 - Release publiée sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
 - Issue labeled sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
 - Issue opened sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
-- 1 commit poussé sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
 - 1 commit poussé sur [LetermeFlorent/claude-account-menu](https://github.com/LetermeFlorent/claude-account-menu)
 - 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 <!--END_SECTION:activity-->
