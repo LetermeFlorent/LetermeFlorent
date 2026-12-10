@@ -19,18 +19,18 @@ Deux extensions VS Code, enfin : [sysmon-statusbar](https://github.com/LetermeFl
 ## Langages
 
 <!--START_SECTION:stack-->
-Répartition du code sur mes dépôts publics : Rust 38 %, PHP 26 %, PowerShell 19 %, Python 9 %, JavaScript 4 %, CSS 2 %, TypeScript 2 %.
+Répartition du code sur mes dépôts publics : Rust 37 %, PHP 25 %, PowerShell 19 %, Python 9 %, JavaScript 5 %, CSS 2 %, TypeScript 2 %.
 <!--END_SECTION:stack-->
 
 ## Activité récente
 
 <!--START_SECTION:activity-->
-- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
-- 1 commit poussé sur [LetermeFlorent/fedora-updates](https://github.com/LetermeFlorent/fedora-updates)
-- Release publiée sur [LetermeFlorent/fedora-updates](https://github.com/LetermeFlorent/fedora-updates)
-- 1 commit poussé sur [LetermeFlorent/claude-statusline](https://github.com/LetermeFlorent/claude-statusline)
 - Release publiée sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
-- Issue opened sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
+- 1 commit poussé sur [LetermeFlorent/fedora-updates](https://github.com/LetermeFlorent/fedora-updates)
+- Branche créée sur [LetermeFlorent/glass-topbar](https://github.com/LetermeFlorent/glass-topbar)
+- 1 commit poussé sur [LetermeFlorent/claude-statusline](https://github.com/LetermeFlorent/claude-statusline)
+- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
+- Release publiée sur [LetermeFlorent/fedora-updates](https://github.com/LetermeFlorent/fedora-updates)
 <!--END_SECTION:activity-->
 
 Me joindre : [LinkedIn](https://www.linkedin.com/in/leterme-florent/).
