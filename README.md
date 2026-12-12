@@ -25,10 +25,10 @@ Répartition du code sur mes dépôts publics : Rust 37 %, PHP 25 %, PowerShell 
 ## Activité récente
 
 <!--START_SECTION:activity-->
+- 1 commit poussé sur [LetermeFlorent/desktop-icons-lite](https://github.com/LetermeFlorent/desktop-icons-lite)
 - Branche créée sur [LetermeFlorent/desktop-icons-lite](https://github.com/LetermeFlorent/desktop-icons-lite)
 - 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - 1 commit poussé sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
-- 1 commit poussé sur [LetermeFlorent/desktop-icons-lite](https://github.com/LetermeFlorent/desktop-icons-lite)
 - 1 commit poussé sur [LetermeFlorent/fedora-updates](https://github.com/LetermeFlorent/fedora-updates)
 - 1 commit poussé sur [LetermeFlorent/claude-statusline](https://github.com/LetermeFlorent/claude-statusline)
 <!--END_SECTION:activity-->
