@@ -25,12 +25,12 @@ Répartition du code sur mes dépôts publics : Rust 38 %, PHP 26 %, PowerShell 
 ## Activité récente
 
 <!--START_SECTION:activity-->
-- 1 commit poussé sur [LetermeFlorent/projet-cda-visios](https://github.com/LetermeFlorent/projet-cda-visios)
-- Release publiée sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
-- Issue opened sur [LetermeFlorent/projet-cda-visios](https://github.com/LetermeFlorent/projet-cda-visios)
-- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - 1 commit poussé sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
-- 1 commit poussé sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+- 1 commit poussé sur [LetermeFlorent/claude-ratelimit-statusbar](https://github.com/LetermeFlorent/claude-ratelimit-statusbar)
+- 1 commit poussé sur [LetermeFlorent/projet-cda-visios](https://github.com/LetermeFlorent/projet-cda-visios)
+- Branche créée sur [LetermeFlorent/projet-cda-visios](https://github.com/LetermeFlorent/projet-cda-visios)
+- 1 commit poussé sur [LetermeFlorent/claude-account-menu](https://github.com/LetermeFlorent/claude-account-menu)
+- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 <!--END_SECTION:activity-->
 
 Me joindre : [LinkedIn](https://www.linkedin.com/in/leterme-florent/).
