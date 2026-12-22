@@ -19,18 +19,18 @@ Deux extensions VS Code, enfin : [sysmon-statusbar](https://github.com/LetermeFl
 ## Langages
 
 <!--START_SECTION:stack-->
-Répartition du code sur mes dépôts publics : Rust 38 %, PHP 25 %, PowerShell 19 %, Python 9 %, JavaScript 4 %, CSS 2 %, TypeScript 2 %.
+Répartition du code sur mes dépôts publics : Rust 39 %, PHP 25 %, PowerShell 18 %, Python 9 %, JavaScript 4 %, CSS 2 %, TypeScript 2 %.
 <!--END_SECTION:stack-->
 
 ## Activité récente
 
 <!--START_SECTION:activity-->
-- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
-- Issue opened sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - Issue labeled sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
+- Issue opened sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
+- Issue closed sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
+- Commentaire sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
+- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - 1 commit poussé sur [LetermeFlorent/claude-ratelimit-statusbar](https://github.com/LetermeFlorent/claude-ratelimit-statusbar)
-- 1 commit poussé sur [LetermeFlorent/claude-account-menu](https://github.com/LetermeFlorent/claude-account-menu)
-- 1 commit poussé sur [LetermeFlorent/claude-skills](https://github.com/LetermeFlorent/claude-skills)
 <!--END_SECTION:activity-->
 
 Me joindre : [LinkedIn](https://www.linkedin.com/in/leterme-florent/).
