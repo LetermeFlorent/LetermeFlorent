@@ -25,11 +25,11 @@ Répartition du code sur mes dépôts publics : Rust 39 %, PHP 25 %, PowerShell 
 ## Activité récente
 
 <!--START_SECTION:activity-->
+- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - Issue labeled sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - Issue opened sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - Issue closed sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - Commentaire sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
-- 1 commit poussé sur [LetermeFlorent/trame](https://github.com/LetermeFlorent/trame)
 - 1 commit poussé sur [LetermeFlorent/claude-ratelimit-statusbar](https://github.com/LetermeFlorent/claude-ratelimit-statusbar)
 <!--END_SECTION:activity-->
 
